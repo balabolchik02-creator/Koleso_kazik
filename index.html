@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Казино Колесо</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎰 Казино Колесо</h1>
+  <div>Баланс: <span id="balance">0</span> баллов</div>
+
+  <div class="controls">
+    <input type="text" id="secretInput" placeholder="Введи секретный код" />
+    <button onclick="addBalance()">Пополнить</button>
+    <button onclick="spinWheel()">Крутить (10 баллов)</button>
+  </div>
+
+  <div class="wheel-container">
+    <div class="wheel" id="wheel"></div>
+    <div class="pointer">▼</div>
+  </div>
+
+  
+  <img src="jackpot.jpg" id="jackpotImg" class="jackpot-img" alt="Джекпот!">
+ 
+  <script src="script.js"></script>
+</body>
+</html>
